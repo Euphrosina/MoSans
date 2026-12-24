@@ -1,0 +1,277 @@
+{
+ "family": "MoSans",
+ "version": "1.000",
+ "upem": 1000,
+ "glyphs": 30463,
+ "unicodeTotal": 29636,
+ "blocks": [
+  {
+   "block": "Basic Latin",
+   "start": "0x20",
+   "end": "0x7e",
+   "total": 95,
+   "covered": 95
+  },
+  {
+   "block": "Latin-1 Supplement",
+   "start": "0xa0",
+   "end": "0xff",
+   "total": 96,
+   "covered": 96
+  },
+  {
+   "block": "Latin Ext-A",
+   "start": "0x100",
+   "end": "0x17f",
+   "total": 128,
+   "covered": 128
+  },
+  {
+   "block": "Latin Ext-B",
+   "start": "0x180",
+   "end": "0x24f",
+   "total": 208,
+   "covered": 65
+  },
+  {
+   "block": "IPA Extensions",
+   "start": "0x250",
+   "end": "0x2af",
+   "total": 96,
+   "covered": 83
+  },
+  {
+   "block": "Spacing Modifiers",
+   "start": "0x2b0",
+   "end": "0x2ff",
+   "total": 80,
+   "covered": 36
+  },
+  {
+   "block": "Greek",
+   "start": "0x370",
+   "end": "0x3ff",
+   "total": 144,
+   "covered": 80
+  },
+  {
+   "block": "Cyrillic",
+   "start": "0x400",
+   "end": "0x4ff",
+   "total": 256,
+   "covered": 136
+  },
+  {
+   "block": "Hebrew",
+   "start": "0x590",
+   "end": "0x5ff",
+   "total": 112,
+   "covered": 0
+  },
+  {
+   "block": "Arabic",
+   "start": "0x600",
+   "end": "0x6ff",
+   "total": 256,
+   "covered": 0
+  },
+  {
+   "block": "General Punctuation",
+   "start": "0x2000",
+   "end": "0x206f",
+   "total": 112,
+   "covered": 57
+  },
+  {
+   "block": "Superscripts/Subscripts",
+   "start": "0x2070",
+   "end": "0x209f",
+   "total": 48,
+   "covered": 23
+  },
+  {
+   "block": "Currency",
+   "start": "0x20a0",
+   "end": "0x20bf",
+   "total": 32,
+   "covered": 14
+  },
+  {
+   "block": "Combining Diacritics",
+   "start": "0x300",
+   "end": "0x36f",
+   "total": 112,
+   "covered": 56
+  },
+  {
+   "block": "Arrows",
+   "start": "0x2190",
+   "end": "0x21ff",
+   "total": 112,
+   "covered": 17
+  },
+  {
+   "block": "Math Operators",
+   "start": "0x2200",
+   "end": "0x22ff",
+   "total": 256,
+   "covered": 42
+  },
+  {
+   "block": "Misc Technical",
+   "start": "0x2300",
+   "end": "0x23ff",
+   "total": 256,
+   "covered": 3
+  },
+  {
+   "block": "Box Drawing",
+   "start": "0x2500",
+   "end": "0x257f",
+   "total": 128,
+   "covered": 112
+  },
+  {
+   "block": "Geometric Shapes",
+   "start": "0x25a0",
+   "end": "0x25ff",
+   "total": 96,
+   "covered": 16
+  },
+  {
+   "block": "Misc Symbols",
+   "start": "0x2600",
+   "end": "0x26ff",
+   "total": 256,
+   "covered": 5
+  },
+  {
+   "block": "Dingbats",
+   "start": "0x2700",
+   "end": "0x27bf",
+   "total": 192,
+   "covered": 35
+  },
+  {
+   "block": "Enclosed Alphanum",
+   "start": "0x2460",
+   "end": "0x24ff",
+   "total": 160,
+   "covered": 52
+  },
+  {
+   "block": "CJK Symbols/Punct",
+   "start": "0x3000",
+   "end": "0x303f",
+   "total": 64,
+   "covered": 35
+  },
+  {
+   "block": "Hiragana",
+   "start": "0x3040",
+   "end": "0x309f",
+   "total": 96,
+   "covered": 90
+  },
+  {
+   "block": "Katakana",
+   "start": "0x30a0",
+   "end": "0x30ff",
+   "total": 96,
+   "covered": 93
+  },
+  {
+   "block": "CJK Unified",
+   "start": "0x4e00",
+   "end": "0x9fff",
+   "total": 20992,
+   "covered": 20976
+  },
+  {
+   "block": "CJK Ext-A",
+   "start": "0x3400",
+   "end": "0x4dbf",
+   "total": 6592,
+   "covered": 6582
+  },
+  {
+   "block": "CJK Compat",
+   "start": "0xf900",
+   "end": "0xfaff",
+   "total": 512,
+   "covered": 21
+  },
+  {
+   "block": "Hangul Syllables",
+   "start": "0xac00",
+   "end": "0xd7af",
+   "total": 11184,
+   "covered": 0
+  },
+  {
+   "block": "Halfwidth Kana",
+   "start": "0xff60",
+   "end": "0xff9f",
+   "total": 64,
+   "covered": 0
+  }
+ ],
+ "features": [
+  "aalt",
+  "calt",
+  "case",
+  "ccmp",
+  "dlig",
+  "dnom",
+  "frac",
+  "kern",
+  "liga",
+  "lnum",
+  "locl",
+  "mark",
+  "numr",
+  "onum",
+  "ordn",
+  "pnum",
+  "sinf",
+  "ss12",
+  "ss13",
+  "subs",
+  "sups",
+  "tnum",
+  "zero"
+ ],
+ "weights": [
+  [
+   "Light",
+   300,
+   "MoSans-Light"
+  ],
+  [
+   "Regular",
+   400,
+   "MoSans-Regular"
+  ],
+  [
+   "Medium",
+   500,
+   "MoSans-Medium"
+  ],
+  [
+   "Semibold",
+   600,
+   "MoSans-Semibold"
+  ],
+  [
+   "Bold",
+   700,
+   "MoSans-Bold"
+  ]
+ ],
+ "variable": false,
+ "axes": [],
+ "widthClass": 5,
+ "qaltDiff": "U+0051 (Q) → alternate Q glyph (mi.Q)",
+ "ss12": "Enclosed alphanumerics ①..⓪ (U+2460..U+24FF)",
+ "ss13": "Negative circled digits ❶..⓿"
+}
