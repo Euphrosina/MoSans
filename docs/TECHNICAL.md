@@ -1,5 +1,7 @@
 # Technical report
 
+English | [简体中文](TECHNICAL.zh-CN.md)
+
 All values in this report were read directly from the distributed TTF binaries with `fonttools`. No value is inferred, estimated, or copied from a specimen description. The machine-readable source is [`data/mosans.json`](../data/mosans.json).
 
 ## File inventory

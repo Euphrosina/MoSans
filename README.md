@@ -1,5 +1,7 @@
 # MoSans
 
+English | [简体中文](README.zh-CN.md)
+
 [![License: OFL 1.1](https://img.shields.io/badge/license-OFL--1.1-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.000-informational.svg)](CHANGELOG.md)
 [![Weights](https://img.shields.io/badge/weights-5-informational.svg)](#typeface-family)
@@ -270,13 +272,18 @@ Special glyphs observed in the binaries include zero variants (`zero`, `zero.zer
 MoSans/
 ├── .github/FUNDING.yml          Support link configuration
 ├── CHANGELOG.md                 Release history
+├── CHANGELOG.zh-CN.md           Release history (Chinese)
 ├── CONTRIBUTING.md              Contribution guidelines
+├── CONTRIBUTING.zh-CN.md         Contribution guidelines (Chinese)
 ├── LICENSE                      SIL Open Font License 1.1
-├── README.md                    This document
+├── README.md                    English documentation
+├── README.zh-CN.md               Chinese documentation
 ├── data/mosans.json             Machine-readable font analysis
 ├── docs/
 │   ├── GLYPHS.md                Character coverage report
+│   ├── GLYPHS.zh-CN.md          Character coverage report (Chinese)
 │   ├── TECHNICAL.md             Full technical report
+│   ├── TECHNICAL.zh-CN.md        Full technical report (Chinese)
 │   ├── MoSans-Mobile.html       Offline interactive specimen
 │   └── wechat-pay.png           Support QR code
 ├── fonts/                       Ten original TTF files

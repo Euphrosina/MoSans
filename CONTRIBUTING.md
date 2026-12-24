@@ -1,5 +1,7 @@
 # Contributing to MoSans
 
+English | [简体中文](CONTRIBUTING.zh-CN.md)
+
 Thanks for taking the time to improve MoSans. This document describes how to report problems and how to propose changes.
 
 ## Reporting issues

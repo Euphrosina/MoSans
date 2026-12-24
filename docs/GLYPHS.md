@@ -1,5 +1,7 @@
 # Character coverage report
 
+English | [简体中文](GLYPHS.zh-CN.md)
+
 Source: `cmap` of `fonts/MoSans-Regular.ttf`, read with `fonttools`. Machine-readable form: [`data/mosans.json`](../data/mosans.json).
 
 Total mapped codepoints: **29,636**. Total glyphs: **30,463**.
