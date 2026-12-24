@@ -8,6 +8,7 @@
 [![Glyphs](https://img.shields.io/badge/glyphs-30%2C463-informational.svg)](#技术规格)
 [![Unicode](https://img.shields.io/badge/codepoints-29%2C636-informational.svg)](#字符覆盖)
 [![Variable](https://img.shields.io/badge/variable--font-no-lightgrey.svg)](#可变字体状态)
+[![Release](https://img.shields.io/badge/release-v1.000-green.svg)](https://github.com/Euphrosina/MoSans/releases/tag/v1.000)
 
 MoSans 是一套开源现代无衬线字体家族，面向拉丁字母、中文、西里尔字母与希腊字母的混排场景。家族提供五个独立绘制的静态字重，每个字重另附一个 QAlt 版本。本仓库中的全部样张、度量数据与字符统计均直接读取字体二进制文件得出。
 
@@ -20,6 +21,7 @@ MoSans 是一套开源现代无衬线字体家族，面向拉丁字母、中文�
 - [字体家族](#字体家族)
 - [设计说明](#设计说明)
 - [安装](#安装)
+- [发布包下载](#发布包下载)
 - [使用](#使用)
 - [OpenType 特性](#opentype-特性)
 - [字符覆盖](#字符覆盖)
@@ -82,7 +84,7 @@ MoSans 采用 1000 单位每 em 的设计网格。分发的十个文件中，每
 
 ## 安装
 
-1. 从 [`fonts/`](fonts) 下载所需文件，或克隆本仓库：
+1. 从 [v1.000 Release](https://github.com/Euphrosina/MoSans/releases/tag/v1.000) 下载 `MoSans-1.000-fonts.zip`，或从 [`fonts/`](fonts) 取单个文件，或克隆本仓库：
 
    ```bash
    git clone https://github.com/Euphrosina/MoSans.git
@@ -93,6 +95,24 @@ MoSans 采用 1000 单位每 em 的设计网格。分发的十个文件中，每
 3. Web 项目中，把 `fonts/` 目录复制到静态资源目录，并在 CSS 中声明字体。
 
 QAlt 版本与标准版本的 PostScript 名相同，不建议在系统里同时安装两者。需要替代 Q 时，在 CSS 中按文件名显式加载其中一个。
+
+## 发布包下载
+
+预打包文件已附在 [v1.000 Release](https://github.com/Euphrosina/MoSans/releases/tag/v1.000) 页面；GitHub 自动生成的 "Source code" 压缩包包含完整仓库。
+
+| 文件 | 内容 |
+| --- | --- |
+| `MoSans-1.000-fonts.zip` | 十个原始 TTF、`LICENSE`、中英 README、`INSTALL.md` 与 `安装说明.txt` |
+| `MoSans-1.000-specimens.zip` | 五张样张图、离线 HTML 样张、渲染脚本、技术报告与检测数据 |
+| `SHA256SUMS.txt` | 两个压缩包的校验和 |
+
+安装前可先校验：
+
+```bash
+sha256sum -c SHA256SUMS.txt
+```
+
+Windows PowerShell 可用 `Get-FileHash MoSans-1.000-fonts.zip -Algorithm SHA256` 比对。
 
 ## 使用
 

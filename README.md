@@ -8,6 +8,7 @@ English | [简体中文](README.zh-CN.md)
 [![Glyphs](https://img.shields.io/badge/glyphs-30%2C463-informational.svg)](#technical-specification)
 [![Unicode](https://img.shields.io/badge/codepoints-29%2C636-informational.svg)](#character-coverage)
 [![Variable](https://img.shields.io/badge/variable--font-no-lightgrey.svg)](#variable-font-status)
+[![Release](https://img.shields.io/badge/release-v1.000-green.svg)](https://github.com/Euphrosina/MoSans/releases/tag/v1.000)
 
 MoSans is an open-source, modern sans-serif typeface family designed for Latin, Chinese, Cyrillic, and Greek text. It ships as five statically drawn weights, with an additional QAlt cut for each weight. Every specimen, metric, and character count in this repository is derived from the font binaries themselves.
 
@@ -20,6 +21,7 @@ MoSans is an open-source, modern sans-serif typeface family designed for Latin, 
 - [Typeface family](#typeface-family)
 - [Design](#design)
 - [Installation](#installation)
+- [Release packages](#release-packages)
 - [Usage](#usage)
 - [OpenType features](#opentype-features)
 - [Character coverage](#character-coverage)
@@ -82,7 +84,7 @@ Recommended pairings: Light 300 for large display and captions, Regular 400 for 
 
 ## Installation
 
-1. Download the files from [`fonts/`](fonts), or clone this repository:
+1. Download `MoSans-1.000-fonts.zip` from the [v1.000 release](https://github.com/Euphrosina/MoSans/releases/tag/v1.000), or take individual files from [`fonts/`](fonts), or clone this repository:
 
    ```bash
    git clone https://github.com/Euphrosina/MoSans.git
@@ -93,6 +95,22 @@ Recommended pairings: Light 300 for large display and captions, Regular 400 for 
 3. For web projects, copy the `fonts/` directory into your static assets and declare the faces in CSS.
 
 Because the QAlt cuts share a PostScript name with their standard counterparts, avoid installing both variants system-wide at the same time. Load one of them explicitly by file in CSS when you need the alternate Q.
+
+## Release packages
+
+Prebuilt archives are attached to the [v1.000 release](https://github.com/Euphrosina/MoSans/releases/tag/v1.000). The automatically generated "Source code" archives contain the full repository.
+
+| Asset | Contents |
+| --- | --- |
+| `MoSans-1.000-fonts.zip` | Ten original TTF files, `LICENSE`, bilingual README files, `INSTALL.md` and `安装说明.txt` |
+| `MoSans-1.000-specimens.zip` | Five specimen images, offline HTML specimen, render scripts, technical reports and analysis data |
+| `SHA256SUMS.txt` | Checksums for both archives |
+
+Verify a download before installing:
+
+```bash
+sha256sum -c SHA256SUMS.txt
+```
 
 ## Usage
 
