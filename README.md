@@ -3,8 +3,32 @@
 > This fork repository is to archive MoSans (https://github.com/Euphrosina/MoSans), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typefaces: MiSans (Hanyi) and Favorit (Dinamo).
 >
 > 此派生仓库旨在归档 MoSans (https://github.com/Euphrosina/MoSans); 该字体存在争议于试图使用开源许可协议但其字形盗用自商业字体 MiSans (汉仪) 和 Favorit (Dinamo).
->
-> Original readme text below. / 以下是原介绍文本。
+
+## IMPORTANT/重要: On PR behaviours of original author / 关于原作者的公关行为
+
+***(en)***
+
+Since the copyright dispute of the typefaces was discovered, the original author of this font series has been consistently suppressing related questions and has now very likely hidden one of the involved repos, *Tinglu Wenkai* (https://github.com/Euphrosina/TingLuWenKai, archived as https://github.com/Scratchbin/TingLuWenKai-archive-261226-1). At the same time, the original author has been trying to defend themself by alleged unfortunate backgrounds that are clearly suspicious according to open-source information discovered.
+
+**Caution is strongly advised on some behaviours in this series of copyright disputes.**
+
+The speech suppression mentioned above includes:
+
+- Closing the repository's issues and discussions;
+- Closing comment sections of related videos.
+
+***(zh-CN)***
+
+该系列字体的原作者自被发现版权争议起一向镇压相关质疑声且至今已经极可能隐藏涉事库之一「汀鹭文楷」(https://github.com/Euphrosina/TingLuWenKai, 存档为 https://github.com/Scratchbin/TingLuWenKai-archive-261226-1). 同时，该作者试图自辩以既有不幸人设其明显可疑据已被发掘的开源信息。
+
+**本人强烈建议谨慎看待该系列版权争议中部分人员的表现。**
+
+上述言论镇压例如：
+
+- 关闭存储库的议题区与讨论区；
+- 关闭相关视频的评论渠道。
+
+Original readme text below. / 以下是原介绍文本。
 
 # MoSans
 
